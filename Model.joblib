@@ -1,0 +1,5 @@
+{
+  "model": <transformers.models.gpt2.modeling_gpt2.GPT2LMHeadModel object>,
+  "tokenizer": <transformers.models.gpt2.tokenization_gpt2.GPT2Tokenizer object>,
+  "model_name": "gpt2"
+}
